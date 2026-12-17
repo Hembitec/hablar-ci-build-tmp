@@ -1,4 +1,4 @@
-﻿# Third-party notices
+# Third-party notices
 
 Hablar is MIT-licensed (see [LICENSE](LICENSE)). It builds on the following
 open-source work.

@@ -1,4 +1,4 @@
-﻿# Security policy
+# Security policy
 
 Hablar handles your microphone, your API keys and the text it types into
 other apps, so we take security reports seriously. Thank you for helping keep
