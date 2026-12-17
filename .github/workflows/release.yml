@@ -110,7 +110,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "${APPLE_CERTIFICATE:-}" ]; then
-            echo "::notice::No Apple signing secrets configured â€” building unsigned."
+            echo "::notice::No Apple signing secrets configured — building unsigned."
             exit 0
           fi
           {
@@ -139,7 +139,7 @@ jobs:
             } >> "$GITHUB_ENV"
             echo "::notice::Notarization enabled."
           else
-            echo "::warning::Signing without notarization â€” macOS will still warn users."
+            echo "::warning::Signing without notarization — macOS will still warn users."
           fi
 
       # The in-app updater only installs bundles signed with Hablar's key

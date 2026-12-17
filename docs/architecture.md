@@ -1,4 +1,4 @@
-﻿# Architecture
+# Architecture
 
 Hablar is a [Tauri 2](https://tauri.app) app: a Rust backend that records,
 transcribes and pastes, and a React interface in two windows.
@@ -16,7 +16,7 @@ transcribes and pastes, and a React interface in two windows.
                           â”€â”€â–º overlay pill (phase, voice level)
 ```
 
-## Backend â€” `src-tauri/src`
+## Backend — `src-tauri/src`
 
 | Module | Role |
 | --- | --- |
@@ -171,7 +171,7 @@ Hablar updates itself with Tauri's updater plugin, driven from Rust:
   outcome, failures included, in plain words.
 - `latest.json` is written by the release workflow and names one bundle per
   platform and installer (`darwin-aarch64`, `windows-x86_64-nsis`,
-  `linux-x86_64-appimage`â€¦). The plugin picks the one matching how Hablar was
+  `linux-x86_64-appimage`…). The plugin picks the one matching how Hablar was
   installed, so an MSI install stays an MSI install.
 - The signature must come from Hablar's key and name the announced version,
   or nothing is installed. On Windows the installer runs in passive mode.
@@ -275,9 +275,9 @@ A flaky network, or a crash on this computer, must never cost a dictation.
 
 ### A space after each dictation
 
-A pasted dictation that ends a sentence or clause (`. ! ? â€¦ : ; ,`, Arabic's
+A pasted dictation that ends a sentence or clause (`. ! ? … : ; ,`, Arabic's
 and Hindi's marks, perhaps followed by a closing quote or bracket) gets one
-space after it, so the next one doesn't stick to it ("â€¦today.Next"). Text
+space after it, so the next one doesn't stick to it ("…today.Next"). Text
 with Han, kana or Thai is typed as it is: those scripts put no space between
 sentences. Only the paste gets it; copy mode, the history and *Copy last
 transcript* keep the text as transcribed.
@@ -315,7 +315,7 @@ it back once the target app has read the transcript.
 - If the keystroke can't be sent, the transcript stays on the clipboard, to
   paste by hand.
 
-## Interface â€” `src`
+## Interface — `src`
 
 Built on the [design system](design-system.md).
 

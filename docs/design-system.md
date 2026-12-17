@@ -1,4 +1,4 @@
-﻿# Hablar design system
+# Hablar design system
 
 Hablar should feel obvious to someone who has never heard of an API key, and
 calm enough to live on screen all day. Everything below serves that.
@@ -56,7 +56,7 @@ being Hablar's own, wears the Hablar mark with a cloud badge (`CloudMark`).
 | Page and step titles | Instrument Serif | 32 px (`text-title`) |
 | Section titles | Instrument Serif | 22 px (`text-heading`) |
 | Interface | Schibsted Grotesk | 14 px body, 13 px hints, 12 px captions |
-| Keys, models, times | IBM Plex Mono | 10.5â€“13 px |
+| Keys, models, times | IBM Plex Mono | 10.5–13 px |
 
 Serif titles may put their second half in *italics* ("Your voice, *typed
 anywhere*."). Fonts are bundled, so Hablar looks the same offline.
@@ -67,12 +67,12 @@ tokens and Tailwind's `dark:` variant both honour).
 
 ### Shape, depth, motion
 
-- Radius: fields 12 px, cards 18 px (`rounded-card`), hero and stage 22â€“26 px,
+- Radius: fields 12 px, cards 18 px (`rounded-card`), hero and stage 22–26 px,
   buttons and pills fully round.
 - Depth: `shadow-card` is a hairline; `shadow-raised` lifts the hero, the
   onboarding scenes and anything floating.
 - Motion: entrances rise 10 px and fade in over 0.55 s (`rise`), staggered by
-  40â€“60 ms. The voice bars `dance`, the caret blinks, connectors `flow`.
+  40–60 ms. The voice bars `dance`, the caret blinks, connectors `flow`.
   Everything stops under *Reduce motion*.
 
 ## Components (`src/ui`)
